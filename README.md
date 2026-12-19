@@ -13,7 +13,6 @@ Areas of interest:
 
 - Offensive & defensive security
 - Vulnerability research & exploitation
-- Application & network security
 - Reverse engineering & binary analysis
 - Operating systems & memory internals
 - Capture the Flag (CTF)
