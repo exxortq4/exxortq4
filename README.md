@@ -7,15 +7,12 @@
 ![Linux](https://img.shields.io/badge/Linux-39382e?style=flat&logo=linux&logoColor=cec6ae)
 ![Windows](https://img.shields.io/badge/Windows-30383e?style=flat)
 ![IDA Pro](https://img.shields.io/badge/IDA_Pro-39343e?style=flat)
-![Ghidra](https://img.shields.io/badge/Ghidra-3e3030?style=flat)
 ![x64dbg](https://img.shields.io/badge/x64dbg-30383e?style=flat)
 ![Wireshark](https://img.shields.io/badge/Wireshark-30383e?style=flat&logo=wireshark&logoColor=b4c3ce)
 ![Git](https://img.shields.io/badge/Git-3e3430?style=flat&logo=git&logoColor=cdb8ae)
 ![CMake](https://img.shields.io/badge/CMake-30383e?style=flat&logo=cmake&logoColor=b4c3ce)
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-30383e?style=flat)
 ![Binary Exploitation](https://img.shields.io/badge/Binary_Exploitation-39343e?style=flat)
-![Vulnerability Research](https://img.shields.io/badge/Vulnerability_Research-3e3030?style=flat)
-![CTF](https://img.shields.io/badge/CTF-35392e?style=flat&logo=hackthebox&logoColor=c0c6ae)
 
 ### 01 / research
 
