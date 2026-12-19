@@ -1,28 +1,20 @@
 
-# exxortq4
+<div align="center">
 
-`cybersecurity` / `reverse engineering`
+<h1>e x x o r t q 4</h1>
 
-Exploring software internals and low-level systems.
+<sub>cybersecurity / reverse engineering</sub>
 
-### focus
-
-- Reverse engineering & binary analysis
-- Cybersecurity & CTF
-- Low-level programming
-
-### stack
-
-![C++](https://img.shields.io/badge/C++-181717?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
-
-### projects
-
-- [LowFlow](https://github.com/exxortq4/LowFlow) — lightweight C++ desktop UI SDK.
-- [ctf_tasks](https://github.com/exxortq4/ctf_tasks) — collection of CTF challenges.
+<br>
 
 ---
 
-[telegram](https://t.me/moveax064)
+Binary Analysis · Low-Level Development
 
-<sub>understand how things work beneath the surface.</sub>
+`C++` · `Python`
+
+---
+
+<sub><a href="https://t.me/moveax064">telegram</a></sub>
+
+</div>
