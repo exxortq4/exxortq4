@@ -1,6 +1,3 @@
-
-# exxortq4.
-
 **Cybersecurity & Reverse Engineering**
 
 ![C++](https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=white)
