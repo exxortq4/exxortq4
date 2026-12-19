@@ -1,9 +1,11 @@
+
+# exxortq4.
+
 **Cybersecurity & Reverse Engineering**
 
-![C++](https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white)
-![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-18181b?style=flat-square&logo=hackaday&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-18181b?style=flat-square&logo=tryhackme&logoColor=white)
+![Security](https://img.shields.io/badge/CYBERSECURITY-18181b?style=flat-square&logoColor=white)
+![Reverse](https://img.shields.io/badge/REVERSE_ENGINEERING-18181b?style=flat-square&logoColor=white)
+![LowLevel](https://img.shields.io/badge/LOW_LEVEL-18181b?style=flat-square&logoColor=white)
 
 ---
 
@@ -12,40 +14,26 @@
 Interested in software internals, reverse engineering
 and low-level development.
 
-Exploring binaries, analyzing software behavior
-and building native applications.
+Exploring binary structures, analyzing software behavior
+and understanding underlying system mechanisms.
 
 ### `02` — Technical focus
 
-| Area | Focus |
+| Domain | Focus |
 | :--- | :--- |
-| **Reverse Engineering** | Binary analysis, disassembly |
-| **Cybersecurity** | Security research, CTF |
-| **Low-Level** | Memory, software internals |
-| **Development** | Native applications, automation |
+| **Reverse Engineering** | Binary analysis & disassembly |
+| **Cybersecurity** | Security research & CTF |
+| **Low-Level** | Memory & software internals |
+| **Development** | Native applications & automation |
 
-### `03` — Tech stack
+### `03` — Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,py&theme=dark" />
+![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-18181b?style=for-the-badge&logo=python&logoColor=white)
 
-<br>
-
-**C++** — Native & low-level development.  
-**Python** — Scripting & automation.
-
-### `04` — Selected projects
-
-<a href="https://github.com/exxortq4/LowFlow">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=exxortq4&repo=LowFlow&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e&border_color=30363d" />
-</a>
-<a href="https://github.com/exxortq4/ctf_tasks">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=exxortq4&repo=ctf_tasks&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e&border_color=30363d" />
-</a>
+**C++** — Native applications, low-level programming.  
+**Python** — Scripting, automation, research utilities.
 
 ---
 
-<a href="https://t.me/moveax064">
-  <img src="https://img.shields.io/badge/TELEGRAM-18181b?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
-
-<sub>Research. Analyze. Understand.</sub>
+[![Telegram](https://img.shields.io/badge/TELEGRAM-18181b?style=flat-square&logo=telegram&logoColor=white)](https://t.me/moveax064)
