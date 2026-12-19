@@ -6,19 +6,27 @@
 
 ### 01 / research
 
-Exploring software internals, executable structures
-and the behavior of compiled applications.
+Exploring cybersecurity, attack surfaces, security mechanisms
+and the internal architecture of modern systems.
 
+Areas of interest:
+
+- Offensive & defensive security
+- Vulnerability research & exploitation
+- Application & network security
 - Reverse engineering & binary analysis
-- Cybersecurity & CTF
-- Memory & low-level systems
+- Operating systems & memory internals
+- Capture the Flag (CTF)
 
 ### 02 / development
 
-Native software, research utilities and automation.
+Native software, security tooling, research utilities
+and automation.
 
-**C++** — Native & low-level development.  
-**Python** — Scripting & automation.
+**C++** — System programming, native applications
+and low-level development.
+
+**Python** — Security tooling, scripting and automation.
 
 ---
 
