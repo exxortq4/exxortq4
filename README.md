@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**exxortq4/exxortq4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# exxortq4
 
-Here are some ideas to get you started:
+`cybersecurity` / `reverse engineering`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Exploring software internals and low-level systems.
+
+### focus
+
+- Reverse engineering & binary analysis
+- Cybersecurity & CTF
+- Low-level programming
+
+### stack
+
+![C++](https://img.shields.io/badge/C++-181717?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white)
+
+### projects
+
+- [LowFlow](https://github.com/exxortq4/LowFlow) — lightweight C++ desktop UI SDK.
+- [ctf_tasks](https://github.com/exxortq4/ctf_tasks) — collection of CTF challenges.
+
+---
+
+[telegram](https://t.me/moveax064)
+
+<sub>understand how things work beneath the surface.</sub>
