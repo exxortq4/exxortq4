@@ -1,39 +1,33 @@
 
-# exxortq4.
+# zx / exxortq4
 
-**Cybersecurity & Reverse Engineering**
-
-![Security](https://img.shields.io/badge/CYBERSECURITY-18181b?style=flat-square&logoColor=white)
-![Reverse](https://img.shields.io/badge/REVERSE_ENGINEERING-18181b?style=flat-square&logoColor=white)
-![LowLevel](https://img.shields.io/badge/LOW_LEVEL-18181b?style=flat-square&logoColor=white)
+<sub>security & reverse engineering</sub>
 
 ---
 
-### `01` — About
+*Understanding what lies beneath.*
 
-Interested in software internals, reverse engineering
-and low-level development.
+![C++](https://img.shields.io/badge/C%2B%2B-30383e?style=flat&logo=cplusplus&logoColor=b4c3ce)
+![Python](https://img.shields.io/badge/Python-35392e?style=flat&logo=python&logoColor=c0c6ae)
 
-Exploring binary structures, analyzing software behavior
-and understanding underlying system mechanisms.
+### 01 / research
 
-### `02` — Technical focus
+Exploring software internals, executable structures
+and the behavior of compiled applications.
 
-| Domain | Focus |
-| :--- | :--- |
-| **Reverse Engineering** | Binary analysis & disassembly |
-| **Cybersecurity** | Security research & CTF |
-| **Low-Level** | Memory & software internals |
-| **Development** | Native applications & automation |
+- Reverse engineering & binary analysis
+- Cybersecurity & CTF
+- Memory & low-level systems
 
-### `03` — Languages
+### 02 / development
 
-![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-18181b?style=for-the-badge&logo=python&logoColor=white)
+Native software, research utilities and automation.
 
-**C++** — Native applications, low-level programming.  
-**Python** — Scripting, automation, research utilities.
+**C++** — Native & low-level development.  
+**Python** — Scripting & automation.
 
 ---
 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-18181b?style=flat-square&logo=telegram&logoColor=white)](https://t.me/moveax064)
+<sub>03 / contact</sub>
+
+[telegram ↗](https://t.me/moveax064)
